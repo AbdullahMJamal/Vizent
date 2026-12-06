@@ -1,0 +1,22 @@
+Refine VIZENT so it looks and behaves like a real, commercial-ready B2B retail SaaS product for Pakistani supermarkets, with zero developer/hackathon clutter in the daily worker UI. Apply these changes in one clean pass:
+
+1. Move the "Roadmap" Card Out of the Main Workspace
+- Remove the "Roadmap / Honest backlog — not in the live product yet. Judges: Tier A demo loop..." card from the Overview, Control Tower, and main navigation screens.
+- Move that Roadmap cleanly into a dedicated "Product Roadmap" tab/section inside Settings (presented professionally as upcoming platform capabilities) AND document it in README.md.
+- Never show internal engineering notes, judge instructions, or system status strings (`vizent-api · ok · Firestore`) in the main store interface.
+
+2. Clean Separation Between Live Store Workspace & Interactive Demo Sandbox
+- Keep the default workspace clean and commercial: real metrics, crisp tables, and actionable empty states (e.g., "+ Add Product", "+ Upload Supplier Invoice", "+ Draft Purchase Order") when a store has no records yet—no "Demo data" badges plastered across the workspace.
+- Add a clean "Interactive Demo" button in the top header bar (or workspace switcher) that toggles Sandbox Mode with preloaded realistic Pakistani supermarket data and the 7-step planted scenario (Dalda cooking oil low stock -> Draft PO -> WhatsApp link -> Invoice upload catching price hike, short delivery, and math error -> Approval -> Payable -> Urdu voice/text query).
+- When inside Sandbox Mode, show a sleek top banner: "Interactive Sandbox — Exploring sample store data | [Reset Sample Data] [Exit to Live Workspace]".
+
+3. Commercial-Grade Front Page (Overview) & Floor Usability
+- Make the Overview screen immediately actionable for a Store Manager or Owner:
+  - Top 4 KPI cards with tabular figures: Total Stock Value (PKR), Stockout Risk Items, Pending Approvals, and Payables Due This Week (PKR).
+  - "Requires Your Approval" action queue right on the front page showing pending Draft POs and flagged Invoice Discrepancies with one-click [Review & Approve] / [Inspect] buttons.
+  - Two-column live operations summary: Low-Stock Watchlist (with days-of-cover bars and quick "Order" action) on the left, and plain-language Agent & Receiving Activity feed on the right.
+  - Fast floor shortcuts at the top or bottom for daily tasks: Scan/Upload Invoice, Receive Delivery, Check Inventory, and Supplier Payables.
+
+4. Polish & Verify Before Deployment
+- Ensure the English / اردو (RTL) toggle, text-size scaler (A / A+), and Push-to-Talk voice assistant button are prominent and smooth in the top bar/assistant dock.
+- Run type-check and production build (`npm run build` / backend checks) to confirm zero errors so we can redeploy to Cloud Run immediately.

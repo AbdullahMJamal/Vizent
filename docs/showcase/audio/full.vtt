@@ -1,0 +1,160 @@
+1
+00:00:00,100 --> 00:00:05,825
+Pakistani supermarket ops drown in stockouts, messy invoices, and money due on WhatsApp.
+
+2
+00:00:05,775 --> 00:00:08,900
+VIZENT is an agent-powered operations co-pilot.
+
+3
+00:00:08,900 --> 00:00:10,937
+Specialists draft and check.
+
+4
+00:00:10,937 --> 00:00:13,900
+You approve every commit that moves cash or stock.
+
+5
+00:00:13,900 --> 00:00:15,112
+Meet the roster.
+
+6
+00:00:15,112 --> 00:00:18,737
+The Orchestrator routes English, Urdu, and Roman Urdu.
+
+7
+00:00:18,737 --> 00:00:25,625
+Invoice, Replenishment, Supplier, Payables, and Verifier agents call typed, audited tools.
+
+8
+00:00:25,625 --> 00:00:30,587
+Large language models never do the arithmetic, and they never write the database alone.
+
+9
+00:00:30,587 --> 00:00:32,550
+Start on the live demo store.
+
+10
+00:00:32,550 --> 00:00:36,300
+Refresh store data so judges see the planted stockout every time.
+
+11
+00:00:36,300 --> 00:00:40,500
+On Stock, Cooking Oil five litre shows roughly two days of cover.
+
+12
+00:00:40,500 --> 00:00:44,612
+Forecast math in code surfaces the risk before shelves go empty.
+
+13
+00:00:44,612 --> 00:00:45,787
+Open Orders.
+
+14
+00:00:45,787 --> 00:00:50,375
+Draft replenishment purchase orders groups low-stock lines by the best supplier.
+
+15
+00:00:50,375 --> 00:00:51,650
+Review the draft.
+
+16
+00:00:51,650 --> 00:00:52,825
+Edit quantity.
+
+17
+00:00:52,825 --> 00:00:54,587
+Confirm the WhatsApp number.
+
+18
+00:00:54,587 --> 00:00:58,150
+Approve — and VIZENT opens a ready-to-send WhatsApp link.
+
+19
+00:00:58,150 --> 00:00:59,662
+Human tap required.
+
+20
+00:00:59,662 --> 00:01:01,200
+No silent sends.
+
+21
+00:01:01,200 --> 00:01:02,512
+Move to Receiving.
+
+22
+00:01:02,512 --> 00:01:05,075
+Link the planted invoice to the purchase order.
+
+23
+00:01:05,075 --> 00:01:06,175
+Run match.
+
+24
+00:01:06,175 --> 00:01:12,800
+Deterministic code — not the model — flags price mismatch, short delivery, and arithmetic errors.
+
+25
+00:01:12,800 --> 00:01:15,337
+Draft a supplier claim for the overcharge.
+
+26
+00:01:15,337 --> 00:01:16,600
+Approve the claim.
+
+27
+00:01:16,600 --> 00:01:20,650
+Then approve the corrected goods receipt so stock and payables update.
+
+28
+00:01:20,650 --> 00:01:22,112
+Open Value Ledger.
+
+29
+00:01:22,112 --> 00:01:27,300
+Every rupee caught is booked with source IDs: invoice, claim, exception.
+
+30
+00:01:27,300 --> 00:01:31,662
+The amounts come from exception math in code, so judges can trust the number.
+
+31
+00:01:31,662 --> 00:01:33,525
+Finally, the assistant.
+
+32
+00:01:33,525 --> 00:01:38,225
+Ask in Roman Urdu: humein kis supplier ko is hafte kitna dena hai?
+
+33
+00:01:38,225 --> 00:01:40,987
+Toggle Reply English or Reply Urdu.
+
+34
+00:01:40,987 --> 00:01:44,575
+The same agents answer with live tools and approval cards.
+
+35
+00:01:44,575 --> 00:01:45,675
+See clearly.
+
+36
+00:01:45,675 --> 00:01:47,212
+Operate intelligently.
+
+37
+00:01:47,212 --> 00:01:50,237
+VIZENT is live on Cloud Run for this buildathon.
+
+38
+00:01:50,237 --> 00:01:53,275
+Judges login: manager at vizent dot store.
+
+39
+00:01:53,275 --> 00:01:54,562
+Agents draft.
+
+40
+00:01:54,562 --> 00:01:55,800
+Humans approve.
+

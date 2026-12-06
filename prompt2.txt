@@ -1,0 +1,29 @@
+Refactor VIZENT into a clean, commercial-ready B2B retail operations SaaS product that real store staff can use daily without developer clutter, while keeping an isolated "Interactive Demo / Sandbox" mode for judges and prospective buyers.
+
+Look closely at the current Overview ("Store operations") screen and apply these upgrades across the whole app:
+
+1. Separate Live Workspace vs. Interactive Demo Mode (No "Demo" Clutter in Production UI)
+- Remove all "Demo data" badges, developer diagnostics (like `vizent-api · ok · Firestore`), and test banners from the main workspace. Real store managers, purchasing officers, and receivers should see a clean, authoritative business tool—never internal engineering status strings.
+- Add a clean, subtle toggle or button in the top utility bar (or Settings/Profile menu) labeled "Launch Interactive Demo" (and when inside demo mode, a slim top bar: "Sandbox Mode — Exploring sample supermarket data | [Reset Demo] [Exit to Live Workspace]").
+- In Live Workspace mode, show real store data (and clean, actionable empty states with primary CTAs like "+ Add First Product", "+ Upload Supplier Invoice", or "+ Create Purchase Order" when a new store starts fresh).
+- Keep the planted 7-step demo scenario (cooking oil low stock, draft PO, invoice discrepancies, payables) fully intact and accessible inside Interactive Demo mode (and via a quick-load "Sample Invoice" option inside Demo mode only).
+
+2. Upgrade the Front Page (Overview / Store Operations) into a True Executive & Floor Dashboard
+- Replace the sparse card layout on the front page with an information-rich, scannable operational dashboard tailored to retail workflows:
+  a) Top KPI Strip (4 high-contrast metric cards with tabular numbers and trend/status indicators):
+     - Total Stock Value (PKR)
+     - Items at Stockout Risk (count + urgent badge)
+     - Pending Approvals (POs & Invoices awaiting sign-off)
+     - Payables Due This Week (PKR + overdue count)
+  b) Priority Action Queue ("Needs Your Decision" / "Do Next"):
+     - Instead of a single generic link card, show actual actionable items with one-click resolution buttons right on the dashboard: e.g., pending Draft POs (with Supplier, SKU count, PKR total, and [Review & Approve]), flagged Invoice Exceptions (Price Mismatch / Short Delivery with PKR variance and [Inspect]), and Overdue Payables.
+  c) Live Operations Split View:
+     - Left column: Low-Stock & Expiring Soon Watchlist (top 5 urgent SKUs with days-of-cover progress bar and quick "Draft PO" action).
+     - Right column: Recent Agent Activity & Receiving Feed (plain-language business updates—e.g., "Replenishment Agent drafted PO #104 for Dalda Cooking Oil", "Invoice Agent flagged PKR 2,400 price variance on Inv #882"—zero raw system logs).
+  d) Quick-Access Floor Actions: Keep fast, large touch-friendly shortcuts for daily floor tasks: Upload/Scan Invoice, Receive Delivery, Check Stock, and Payables Schedule.
+
+3. Polish All Secondary Pages to Commercial SaaS Standards
+- Consistent Layout & Hierarchy: Standardize page headers (clear title, 1-line business subtitle, primary action button on the right), crisp 1px borders (`#E2E8F0`), subtle elevation, and generous table padding with tabular-nums for all PKR amounts, quantities, and dates.
+- Replace Developer Jargon with Retail Terminology: Never show raw database IDs, API statuses, JSON keys, or model names in the UI. Use clear retail terms (SKU, Carton, Days of Cover, Challan / Invoice, Variance, Payable, Due Date).
+- Role-Focused Clarity: Ensure the UI feels effortless for non-technical store staff—clear labels, high-contrast status pills (icon + text + color), large tap targets on mobile for the Receiving & Invoice upload flow, and seamless English / اردو (RTL) switching plus text-size controls in the top header.
+- Keep all existing FastAPI endpoints, Firestore collections, multi-agent logic, and the VIZENT brand palette intact. Verify the build compiles cleanly with zero TypeScript or lint errors.

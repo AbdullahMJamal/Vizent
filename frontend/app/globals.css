@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #0b1f3a;
+  --color-teal: #0f9d9a;
+  --color-cyan: #22c3e6;
+  --color-graphite: #1f2937;
+  --color-bg: #f3f6f8;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-error: #dc2626;
+  --color-info: #2563eb;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-urdu: var(--font-noto-naskh);
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(15, 157, 154, 0.12), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(34, 195, 230, 0.1), transparent 50%),
+    var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-feature-settings: "tnum" 1;
+  min-height: 100vh;
+}
+
+[lang="ur"] body,
+[dir="rtl"] .urdu {
+  font-family: var(--font-noto-naskh), serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+@keyframes vizent-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.vizent-rise {
+  animation: vizent-rise 0.45s ease-out both;
+}
+
+.vizent-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03);
+}

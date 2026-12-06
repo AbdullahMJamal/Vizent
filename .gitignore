@@ -1,0 +1,46 @@
+# Secrets and local env
+.env
+.env.local
+.env.*.local
+!**/.env.example
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Cloud / credentials
+*-firebase-adminsdk-*.json
+service-account*.json
+credentials.json
+.gcloud/
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+dist/
+build/
+.tools/
+docs/showcase/audio/_work_*/

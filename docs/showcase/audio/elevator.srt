@@ -1,0 +1,27 @@
+1
+00:00:00,100 --> 00:00:04,000
+VIZENT — procure-to-pay for Pakistani stores
+
+2
+00:00:04,100 --> 00:00:08,000
+Agents draft restock, invoices, and money due
+
+3
+00:00:08,000 --> 00:00:12,000
+Humans approve every WhatsApp send and payment
+
+4
+00:00:12,100 --> 00:00:16,500
+Match & Value Ledger — math in code, not the model
+
+5
+00:00:16,500 --> 00:00:20,500
+Chat in English, Urdu, or Roman Urdu
+
+6
+00:00:20,500 --> 00:00:23,500
+See clearly. Operate intelligently.
+
+7
+00:00:23,600 --> 00:00:26,275
+Live now — manager@vizent.store

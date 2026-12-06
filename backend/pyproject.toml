@@ -1,0 +1,20 @@
+[project]
+name = "vizent-api"
+version = "0.1.0"
+description = "VIZENT FastAPI backend — supermarket operations agents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.1",
+    "firebase-admin>=7.8.0",
+    "google-cloud-firestore>=2.34.2",
+    "google-cloud-storage>=3.17.3",
+    "google-genai>=3.7.0",
+    "httpx>=0.28.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn[standard]>=0.55.0",
+]

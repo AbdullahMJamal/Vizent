@@ -1,0 +1,15 @@
+Pakistani supermarket ops drown in stockouts, messy invoices, and money due on WhatsApp. VIZENT is an agent-powered operations co-pilot. Specialists draft and check. You approve every commit that moves cash or stock.
+
+Meet the roster. The Orchestrator routes English, Urdu, and Roman Urdu. Invoice, Replenishment, Supplier, Payables, and Verifier agents call typed, audited tools. Large language models never do the arithmetic, and they never write the database alone.
+
+Start on the live demo store. Refresh store data so judges see the planted stockout every time. On Stock, Cooking Oil five litre shows roughly two days of cover. Forecast math in code surfaces the risk before shelves go empty.
+
+Open Orders. Draft replenishment purchase orders groups low-stock lines by the best supplier. Review the draft. Edit quantity. Confirm the WhatsApp number. Approve — and VIZENT opens a ready-to-send WhatsApp link. Human tap required. No silent sends.
+
+Move to Receiving. Link the planted invoice to the purchase order. Run match. Deterministic code — not the model — flags price mismatch, short delivery, and arithmetic errors. Draft a supplier claim for the overcharge. Approve the claim. Then approve the corrected goods receipt so stock and payables update.
+
+Open Value Ledger. Every rupee caught is booked with source IDs: invoice, claim, exception. The amounts come from exception math in code, so judges can trust the number.
+
+Finally, the assistant. Ask in Roman Urdu: humein kis supplier ko is hafte kitna dena hai? Toggle Reply English or Reply Urdu. The same agents answer with live tools and approval cards.
+
+See clearly. Operate intelligently. VIZENT is live on Cloud Run for this buildathon. Judges login: manager at vizent dot store. Agents draft. Humans approve.
